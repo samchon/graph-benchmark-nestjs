@@ -131,7 +131,7 @@
     "eslint": "7.32.0",
     "eslint-config-prettier": "8.6.0",
     "eslint-plugin-import": "2.27.5",
-    "eventsource": "2.0.2",
+    "eventsource": "4.1.0",
     "fancy-log": "2.0.0",
     "fastify": "4.13.0",
     "graphql": "15.8.0",
